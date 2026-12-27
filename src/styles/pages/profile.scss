@@ -1,14 +1,14 @@
-@import "../theme-variables.scss";
+@use "../theme-variables" as theme;
 
 .profile-container {
     display: flex;
     flex-direction: column;
     width: 100%;
     height: 100%;
-    min-height: calc(100vh - #{$navbar-height});
+    min-height: calc(100vh - #{theme.$navbar-height});
     z-index: 1;
     align-items: center;
-    background-color: $colour-purple-3;
+    background-color: theme.$colour-purple-3;
 }
 
 .profile-heading {
@@ -16,8 +16,8 @@
     width: 100%;
     display: flex;
     flex-direction: column;
-    background-color: $colour-purple-1;
-    color: $colour-white;
+    background-color: theme.$colour-purple-1;
+    color: theme.$colour-white;
 }
 
 .profile-content {

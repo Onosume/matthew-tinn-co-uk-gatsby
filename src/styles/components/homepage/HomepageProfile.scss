@@ -1,11 +1,11 @@
-@import "../../theme-variables.scss";
+@use "../../theme-variables" as theme;
 
 .homepage-profile {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    color: $colour-white;
+    color: theme.$colour-white;
     width: auto;
     padding-left: 1rem;
     padding-right: 1rem;
@@ -24,7 +24,7 @@
 }
 
 .homepage-profile-hr {
-    background-color: $colour-white;
+    background-color: theme.$colour-white;
     height: 2px;
     width: 100%;
     margin-bottom: 1.5rem;
