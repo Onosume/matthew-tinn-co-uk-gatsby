@@ -1,4 +1,4 @@
-@import "../../theme-variables.scss";
+@use "../../theme-variables" as theme;
 
 $navMenuWidthMobile: 232px;
 $navMenuWidthDesktop: 525px;
@@ -13,7 +13,7 @@ $navMenuLinksLinkContainerPaddingBottom: 25px;
 
 .navmenu {
     position: fixed;
-    top: $navbar-height;
+    top: theme.$navbar-height;
     z-index: 3;
     height: 100%;
     width: $navMenuWidthMobile;
@@ -39,14 +39,14 @@ $navMenuLinksLinkContainerPaddingBottom: 25px;
 
     a {
         width: 100%;
-        color: $colour-white;
+        color: theme.$colour-white;
         text-decoration: none;
         cursor: pointer;
         padding-bottom: 1rem;;
     }
 
     a:hover {
-        color: $colour-orange;
+        color: theme.$colour-orange;
     }
 }
 

@@ -1,5 +1,5 @@
+@use "../../theme-variables" as theme;
 @import url(https://fonts.googleapis.com/css?family=Lato:400,700);
-@import "../../theme-variables.scss";
 
 html {
     width: 100%;
@@ -60,10 +60,10 @@ img {
 
 button {
     border: 2px solid;
-    border-color: $colour-white;
+    border-color: theme.$colour-white;
     border-radius: 10px;
-    background-color: $colour-grey;
-    color: $colour-white;
+    background-color: theme.$colour-grey;
+    color: theme.$colour-white;
     font-family: 'Lato', sans-serif;
     cursor: pointer;
     min-height: 45px;
@@ -71,8 +71,8 @@ button {
 }
 
 button:hover {
-    color: $colour-orange;
-    border-color: $colour-orange;
+    color: theme.$colour-orange;
+    border-color: theme.$colour-orange;
 }
 
 .page {

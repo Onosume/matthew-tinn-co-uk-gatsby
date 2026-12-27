@@ -1,4 +1,4 @@
-@import "../../theme-variables.scss";
+@use "../../theme-variables" as theme;
 
 $navbarHamburgerIconContainerMarginRight: 10px;
 
@@ -7,7 +7,7 @@ $navbarHamburgerIconContainerMarginRight: 10px;
     top: 0;
     left: 0;
     width: 100%;
-    height: $navbar-height;
+    height: theme.$navbar-height;
     background-color: #3a3939;
     display: flex;
     flex-direction: row;
@@ -34,11 +34,11 @@ $navbarHamburgerIconContainerMarginRight: 10px;
     flex-direction: row;
     align-items: center;
     justify-content: center;
-    color: $colour-orange;
+    color: theme.$colour-orange;
     cursor: pointer;
 
     a {
-        color: $colour-white;
+        color: theme.$colour-white;
         text-decoration: none;
         font-size: 36px;
         display: flex;
@@ -51,6 +51,6 @@ $navbarHamburgerIconContainerMarginRight: 10px;
     }
 
     a:hover{
-        color: $colour-orange;
+        color: theme.$colour-orange;
     }
 }
